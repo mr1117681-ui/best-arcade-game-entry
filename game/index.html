@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Orbit — Salvage the Dying Star</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cabinet">
+  <header id="hud">
+    <div id="lives" class="hud-cell" aria-label="lives"></div>
+    <div id="score-wrap" class="hud-cell">
+      <div id="score-label">SCORE</div>
+      <div id="score">0</div>
+      <div id="combo"></div>
+    </div>
+    <div id="wave-wrap" class="hud-cell">
+      <div id="wave-label">WAVE</div>
+      <div id="wave">1</div>
+    </div>
+  </header>
+  <canvas id="game" width="960" height="600"></canvas>
+  <footer id="help">
+    <span>Move: mouse or WASD / arrows</span>
+    <span>Fire: click or Space</span>
+    <span>Salvage scrap before it burns — dive close to the star for 3&times; pay</span>
+    <span>P pause &middot; R restart &middot; M mute</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
